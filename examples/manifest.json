@@ -1,0 +1,18 @@
+{
+  "Yang-2023-3611": {
+    "no": 208,
+    "unit": "outer-length unit",
+    "mat_sha256": "a8bde71f2b24a929d82e18c86b39356b471b4a4e068acbffcfec9a8315ae396b",
+    "npz_sha256": "584b43bdd62bbe7875ef5e28a5b94bfe530bf3329f781b830d5833558a30b19a",
+    "ny": 288,
+    "nx": 720
+  },
+  "Thakkar-2017-Grit": {
+    "no": 253,
+    "unit": "native map unit",
+    "mat_sha256": "09b0b7523bc99ef4933f648c37226d1c5df11e02dd33488299b6ecc98a42b5ed",
+    "npz_sha256": "725ff76497b32a6b2f2df565b1d5cc062b29d2011ebc500405064c1a0e81438e",
+    "ny": 600,
+    "nx": 1200
+  }
+}
