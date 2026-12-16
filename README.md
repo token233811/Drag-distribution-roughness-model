@@ -9,7 +9,7 @@ This repository reproduces two full-data-fit predictions reported in Supplementa
 | 208 | Yang et al. (2023), surface 3611 | 288 × 720 | 0.265141713827 | 2.690664164902 | 11.859461893276 | 11.175575757799 |
 | 253 | Grit-blasted surface — Thakkar et al. (2017) | 600 × 1200 | 0.159675817997 | 1.476558091129 | 4.064157120604 | 4.901115139092 |
 
-The reference values are taken from column E of Supplementary Table S1, and the reproduced DRM predictions correspond to column F. The $M$ values correspond to $C_M M_0$, reported in column H. All roughness values used for comparison are normalized by $k_{\mathrm{rms}}$.
+The reference values are taken from column F of Supplementary Table S1, and the reproduced DRM predictions correspond to column G. The $M$ values correspond to $C_M M_0$, reported in column I. All roughness values used for comparison are normalized by $k_{\mathrm{rms}}$.
 
 ## Requirements
 
