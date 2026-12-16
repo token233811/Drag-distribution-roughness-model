@@ -7,7 +7,7 @@ This repository reproduces two full-data-fit predictions reported in Supplementa
 | Table S1 No. | Surface | Grid (rows × columns) | $M$ | $k_M/k_{\mathrm{rms}}$ | Reference $k_s/k_{\mathrm{rms}}$ | DRM prediction $k_s/k_{\mathrm{rms}}$ |
 |---:|---|---:|---:|---:|---:|---:|
 | 208 | Yang et al. (2023), surface 3611 | 288 × 720 | 0.265141713827 | 2.690664164902 | 11.859461893276 | 11.175575757799 |
-| 253 | Grit-blasted surface — Thakkar et al. (2017) | 600 × 1200 | 0.159675817997 | 1.476558091129 | 4.064157120604 | 4.901115139092 |
+| 253 | Grit-blasted surface — Thakkar et al. (2018) | 600 × 1200 | 0.159675817997 | 1.476558091129 | 4.064157120604 | 4.901115139092 |
 
 The reference values are taken from column F of Supplementary Table S1, and the reproduced DRM predictions correspond to column G. The $M$ values correspond to $C_M M_0$, reported in column I. All roughness values used for comparison are normalized by $k_{\mathrm{rms}}$.
 
@@ -78,6 +78,6 @@ The implementation casts the height array to `float32` and centres it by subtrac
 
 - **Table S1 No. 208 — surface 3611.** Yang, J., Stroh, A., Lee, S., Bagheri, S., Frohnapfel, B. & Forooghi, P. (2023). Prediction of equivalent sand-grain size and identification of drag-relevant scales of roughness – a data-driven approach. *Journal of Fluid Mechanics*, **975**, A34. [https://doi.org/10.1017/jfm.2023.881](https://doi.org/10.1017/jfm.2023.881)
 
-- **Table S1 No. 253 — grit-blasted surface (sample s8).** Thakkar, M., Busse, A. & Sandham, N. (2017). Surface correlations of hydrodynamic drag for transitionally rough engineering surfaces. *Journal of Turbulence*, **18**(2), 138–169. [https://doi.org/10.1080/14685248.2016.1258119](https://doi.org/10.1080/14685248.2016.1258119)
+- **Table S1 No. 253 — grit-blasted surface (sample s8).** Thakkar, M., Busse, A. & Sandham, N. D. (2018). Direct numerical simulation of turbulent channel flow over a surrogate for Nikuradse-type roughness. *Journal of Fluid Mechanics*, **837**, R1. [https://doi.org/10.1017/jfm.2017.873](https://doi.org/10.1017/jfm.2017.873)
 
 Both example height maps were obtained from the [Roughness Database](https://roughnessdatabase.org/).
