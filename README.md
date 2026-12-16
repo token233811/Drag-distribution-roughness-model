@@ -1,6 +1,6 @@
 # Drag-distribution roughness model (DRM)
 
-This repository reproduces two full-data-fit predictions reported in Supplementary Table S1 of *The drag-distribution roughness model for predicting equivalent sand-grain roughness*. Each prediction is recalculated from a surface-height map and its horizontal coordinates using the fitted DRM parameters supplied with the repository.
+This repository reproduces two full-data-fit predictions reported in Supplementary Table S1 of *A drag-distribution roughness model for predicting equivalent sand-grain roughness across diverse surface morphologies*. Each prediction is recalculated from a surface-height map and its horizontal coordinates using the fitted DRM parameters supplied with the repository.
 
 ## Reproduced cases
 
